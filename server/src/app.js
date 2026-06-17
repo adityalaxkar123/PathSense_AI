@@ -2,7 +2,7 @@ import cors from "cors";
 import express from "express";
 import helmet from "helmet";
 import contactsRouter from "./routes/contacts.js";
-import fallRoutes from "./routes/fallRoutes.ts";
+import fallRoutes from "./routes/fallRoutes.js";
 import fallDetectRoutes from "./routes/fall.routes.js";
 
 const app = express();

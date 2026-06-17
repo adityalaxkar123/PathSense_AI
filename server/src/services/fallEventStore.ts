@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs';
 import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';
-import type { FallDispatchSummary, FallEventRequest, FallStatus } from '../types/fall.ts';
+import type { FallDispatchSummary, FallEventRequest, FallStatus } from '../types/fall.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_FILE = join(__dirname, '../data/fall-events.json');

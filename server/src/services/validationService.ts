@@ -4,9 +4,9 @@ import type {
   FallEventRequest,
   FallEventResponse,
   ValidationResult,
-} from "../types/fall.ts";
-import { send_alert_to_contacts } from "./contactManager.ts";
-import { appendFallEvent } from "./fallEventStore.ts";
+} from "../types/fall.js";
+import { send_alert_to_contacts } from "./contactManager.js";
+import { appendFallEvent } from "./fallEventStore.js";
 
 const CONFIRMATION_TIMEOUT_MS = 5000;
 

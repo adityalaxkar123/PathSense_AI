@@ -185,7 +185,7 @@ export default function MonitoringScreen() {
 
         if (!windowPayload || sampleCount !== targetWindowSize) {
           pendingPotentialFallRef.current = {
-            reason,vs
+            reason,
             triggerSample,
           };
           setApiStatus(

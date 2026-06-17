@@ -1,8 +1,8 @@
 import { Router } from "express";
 import type { Request, Response } from "express";
-import type { FallEventRequest, FallEventResponse } from "../types/fall.ts";
-import { handleFallEvent } from "../services/validationService.ts";
-import { getRecentFallEvents } from "../services/fallEventStore.ts";
+import type { FallEventRequest, FallEventResponse } from "../types/fall.js";
+import { handleFallEvent } from "../services/validationService.js";
+import { getRecentFallEvents } from "../services/fallEventStore.js";
 
 const router = Router();
 

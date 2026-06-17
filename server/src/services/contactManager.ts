@@ -7,7 +7,7 @@ import { readFileSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import Twilio from 'twilio';
-import { sendSMS, type SMSResult } from './smsService.ts';
+import { sendSMS, type SMSResult } from './smsService.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_FILE = join(__dirname, '../data/contacts.json');
@@ -120,6 +120,15 @@ function escapeXml(value: string): string {
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&apos;');
+}
+
+function getTimeoutAlertPhone(): string {
+  const envTimeoutPhone = process.env.TIMEOUT_ALERT_PHONE?.trim();
+  if (envTimeoutPhone && envTimeoutPhone.length > 0) {
+    return envTimeoutPhone;
+  }
+  
+  return getEmergencyPhoneNumber(getContacts()) || '108';
 }
 
 function getCallTarget(contacts: Contact[]): Contact {

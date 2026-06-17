@@ -5,7 +5,7 @@ import { fileURLToPath } from "url";
 import {
   ring_emergency_friend_on_timeout,
   send_alert_to_contacts,
-} from "../services/contactManager.ts";
+} from "../services/contactManager.js";
 
 const router = express.Router();
 
